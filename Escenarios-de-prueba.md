@@ -1,4 +1,4 @@
-Automatización de 5 escenarios de prueba para la web app "Automation Practice".
+**Automatización de 5 escenarios de prueba para la web app "Automation Practice"**.
 
 ## Escenario 1
 * **ID de la HU:** 123
